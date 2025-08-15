@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<!-- 이 문서가 HTML5 표준에 따라 작성되었음을 브라우저에 알립니다. -->
+<html lang="ko">
+  <!-- HTML 문서의 최상위 요소입니다. 콘텐츠가 한국어이므로 lang="ko"로 변경하는 것이 좋습니다. -->
+  <head>
+    <!-- 문서의 메타데이터(정보)를 담는 영역으로, 브라우저에 직접 표시되지 않습니다. -->
+    <meta charset="UTF-8" />
+    <!-- 문자 인코딩을 UTF-8로 설정하여 한글 등 다국어 문자가 깨지지 않도록 합니다. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- 모바일 기기 등 다양한 화면 크기에서 페이지가 잘 보이도록 뷰포트를 설정합니다. -->
+    <title>나만의 취미 탐색</title>
+    <!-- 브라우저 탭에 표시될 페이지의 제목입니다. 내용을 잘 나타내는 제목으로 변경했습니다. -->
+    <link
+      rel="stylesheet"
+      href="https://storage.googleapis.com/codingvalley/src/CSS_p5_style.css"
+    />
+    <!-- Google Storage에 호스팅된 외부 CSS 파일을 연결합니다. 이 프로젝트의 기본 스타일이 담겨있을 수 있습니다. -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- 이 HTML 파일과 같은 폴더에 있는 style.css 파일을 연결합니다. 사용자가 직접 작성한 스타일이 여기에 정의됩니다. -->
+  </head>
+  <body>
+    <!-- 웹페이지에 실제로 보이는 모든 콘텐츠를 담는 영역입니다. -->
+    <div class="device">
+      <!-- 전체 콘텐츠를 감싸는 최상위 컨테이너입니다. 'device' 클래스명으로 보아 모바일 기기 화면처럼 보이도록 스타일링될 수 있습니다. -->
+      <header class="search-container">
+        <!-- 페이지 상단의 검색 영역을 나타내는 헤더입니다. -->
+        <div class="search-icon-box">
+          <img
+            src="https://storage.googleapis.com/codingvalley/src/CSS_p5_widgets.svg"
+            alt="widgets"
+            id="icon-widgets"
+          />
+        </div>
+        <div class="search-icon-box">
+          <img
+            src="https://storage.googleapis.com/codingvalley/src/CSS_p5_search.svg"
+            alt="search"
+            id="icon-search"
+          />
+        </div>
+      </header>
+      <main class="course-container grid">
+        <!-- 페이지의 주요 콘텐츠 영역입니다. 'grid' 클래스를 통해 CSS Grid 레이아웃이 적용될 것을 암시합니다. -->
+        <div class="grid-cell">
+          <!-- 그리드 레이아웃의 각 칸(셀)을 나타냅니다. -->
+          <article
+            class="course weekly-event"
+            style="
+              background-image: url(https://storage.googleapis.com/codingvalley/src/CSS_p5_weekly-course.avif);
+            "
+          >
+            <!-- '주간 이벤트'와 같은 하나의 독립적인 콘텐츠 묶음을 나타내는 <article> 태그입니다. -->
+            <!-- style 속성을 사용해 배경 이미지를 직접 지정했습니다. CSS 파일로 분리하면 유지보수가 더 편리합니다. -->
+            <dt class="course-title">파도가 칠 때 서핑을!</dt>
+            <!-- dt는 원래 정의 목록(dl)의 용어(term)를 나타냅니다. 여기서는 제목으로 사용되었지만, 의미상 h3 등이 더 적합할 수 있습니다. -->
+            <dl class="course-detail">
+              <!-- dl은 정의 목록을 나타냅니다. 여기서는 설명글을 담고 있는데, 의미상 p 태그가 더 적합합니다. -->
+              뜨거운 여름이 다가오는 지금! <br />
+              바다가 그립지 않으신가요? <br />
+              최대 50% 할인된 가격으로 서핑을 즐겨보세요!
+            </dl>
+            <div class="course-like">
+              <!-- '좋아요' 아이콘을 담는 컨테이너입니다. -->
+              <img
+                src="https://storage.googleapis.com/codingvalley/src/CSS_p5_heart.svg"
+                alt="heart"
+                id="icon-heart"
+              />
+            </div>
+          </article>
+        </div>
+        <div class="grid-cell">
+          <h2 class="course-instroduction">나만의 취향 탐색</h2>
+          <!-- "나만의 취향 탐색"이라는 부제목입니다. -->
+        </div>
+        <div class="grid-cell">
+          <div
+            class="course"
+            style="
+              background-image: url(https://storage.googleapis.com/codingvalley/src/CSS_p5_course-trip.avif);
+            "
+          >
+            <!-- '여행' 카테고리 카드입니다. -->
+            <dt class="course-title">여행</dt>
+            <dl class="course-detail">국내외 취미 여행</dl>
+          </div>
+        </div>
+        <div class="grid-cell">
+          <div
+            class="course"
+            style="
+              background-image: url(https://storage.googleapis.com/codingvalley/src/CSS_p5_course-activity.avif);
+            "
+          >
+            <!-- '액티비티' 카테고리 카드입니다. -->
+            <dt class="course-title">액티비티</dt>
+            <dl class="course-detail">매일매일 재밌는 모험</dl>
+          </div>
+        </div>
+        <div class="grid-cell">
+          <div
+            class="course"
+            style="
+              background-image: url(https://storage.googleapis.com/codingvalley/src/CSS_p5_course-class.avif);
+            "
+          >
+            <!-- '클래스' 카테고리 카드입니다. -->
+            <dt class="course-title">클래스</dt>
+            <dl class="course-detail">새로운 지식 배우기</dl>
+          </div>
+        </div>
+      </main>
+      <nav class="nav-container">
+        <!-- 페이지 하단의 내비게이션 바(메뉴) 영역입니다. -->
+        <div class="nav-icon">
+          <!-- 내비게이션 아이콘 각각을 감싸는 컨테이너입니다. -->
+          <img
+            src="https://storage.googleapis.com/codingvalley/src/CSS_p5_explore.svg"
+            alt="explore"
+            id="icon-explore"
+          />
+          <!-- '탐색' 아이콘 이미지입니다. alt 속성은 이미지를 불러올 수 없을 때 대신 표시될 텍스트입니다. -->
+        </div>
+        <div class="nav-icon">
+          <img
+            src="https://storage.googleapis.com/codingvalley/src/CSS_p5_book.svg"
+            alt="book"
+            id="icon-book"
+          />
+          <!-- '예약' 아이콘 이미지입니다. -->
+        </div>
+        <div class="nav-icon">
+          <img
+            src="https://storage.googleapis.com/codingvalley/src/CSS_p5_shopping.svg"
+            alt="shopping"
+            id="icon-shopping"
+          />
+          <!-- '쇼핑' 아이콘 이미지입니다. -->
+        </div>
+        <div class="nav-icon">
+          <img
+            src="https://storage.googleapis.com/codingvalley/src/CSS_p5_bookmark.svg"
+            alt="bookmark"
+            id="icon-bookmark"
+          />
+          <!-- '북마크' 아이콘 이미지입니다. -->
+        </div>
+      </nav>
+    </div>
+  </body>
+</html>
